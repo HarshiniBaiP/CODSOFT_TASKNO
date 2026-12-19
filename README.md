@@ -36,3 +36,8 @@
    cd CODSOFT_TASKNO
    python task1_todo_list.py
    ```
+
+---
+
+## Demo Video
+- **LinkedIn Post:** [Watch Project Demo](https://lnkd.in/p/g7atbzmW)
